@@ -116,3 +116,5 @@ Bangalore, Karnataka 560024, India
 Mobile Number: 9743882299
 Email: enquiry.g@revapucollege.edu.in
 College Website: [REVA Independent PU College Ganganagar](https://www.revapucollege.edu.in/ganganagar/about-ganganagar)
+
+![](https://www.revapucollege.edu.in/images/ganganagar/LABS/Biology-Lab.jpg)
