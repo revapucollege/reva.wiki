@@ -118,3 +118,8 @@ Email: enquiry.g@revapucollege.edu.in
 College Website: [REVA Independent PU College Ganganagar](https://www.revapucollege.edu.in/ganganagar/about-ganganagar)
 
 ![](https://www.revapucollege.edu.in/images/ganganagar/LABS/Biology-Lab.jpg)
+![](https://www.revapucollege.edu.in/images/ganganagar/LABS/Physics-Lab.jpg)
+![](https://www.revapucollege.edu.in/images/ganganagar/sports-2.jpg)
+![](https://www.revapucollege.edu.in/images/ganganagar/library-4.jpg)
+![](https://www.revapucollege.edu.in/images/ganganagar/library-3.jpg)
+
